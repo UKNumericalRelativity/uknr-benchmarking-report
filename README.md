@@ -3,7 +3,7 @@
 LaTeX source for the [UK Numerical Relativity (UKNR)](https://www.uknumericalrelativity.org/)
 Collaboration's report *Numerical Relativity Code Assessment*, which
 presents strong-scaling and profiling benchmarks of numerical relativity codes
-(including the Einstein Toolkit, GRChombo/GRTeclyn, MHDuet, and BAM) on UK
+(including the Einstein Toolkit, GRTeclyn, MHDuet, ExaGRyPE and BAM) on UK
 supercomputing facilities such as COSMA8 and Tursa.
 
 The report accompanies the main
